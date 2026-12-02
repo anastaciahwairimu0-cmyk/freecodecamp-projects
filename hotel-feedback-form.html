@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotel Feedback Form</title>
+</head>
+<body>
+  <h1>Hotel Feedback Form</h1>
+
+  <p>
+    Thank you for staying with us. Please share your experience.
+  </p>
+
+  <form action="https://hotel-feedback.freecodecamp.org" method="POST">
+
+    <fieldset>
+      <legend>Personal Information</legend>
+
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="age">Age:</label>
+      <input type="number" id="age" name="age" min="18" max="100">
+    </fieldset>
+
+    <fieldset>
+      <legend>Hotel Stay</legend>
+
+      <p>Was this your first time staying at our hotel?</p>
+
+      <label for="yes">
+        <input type="radio" id="yes" name="first-time" value="yes">
+        Yes
+      </label>
+
+      <label for="no">
+        <input type="radio" id="no" name="first-time" value="no">
+        No
+      </label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Reason for Your Stay</legend>
+
+      <p>How did you hear about our hotel?</p>
+
+      <label for="social-media">
+        <input type="checkbox" id="social-media" name="reason" value="social-media">
+        Social Media Ads
+      </label>
+
+      <label for="friends">
+        <input type="checkbox" id="friends" name="reason" value="friends">
+        Friends or Family
+      </label>
+
+      <label for="search-engine">
+        <input type="checkbox" id="search-engine" name="reason" value="search-engine">
+        Search Engine
+      </label>
+
+      <label for="other">
+        <input type="checkbox" id="other" name="reason" value="other">
+        Other
+      </label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Additional Feedback</legend>
+
+      <label for="comments">Tell us about your experience:</label>
+      <textarea id="comments" name="comments" rows="5" cols="30"></textarea>
+    </fieldset>
+
+    <button type="submit">Submit Feedback</button>
+  </form>
+</body>
+</html>

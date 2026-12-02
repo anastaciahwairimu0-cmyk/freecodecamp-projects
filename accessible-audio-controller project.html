@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Controls</title>
+</head>
+<body>
+  <h1>Audio Controls</h1>
+
+  <audio id="audio-player">
+    <source src="audio.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+
+  <button type="button">Play</button>
+
+  <button type="button">Mute</button>
+
+  <label id="volume-label" for="volume">
+    Volume
+  </label>
+
+  <input
+    type="range"
+    id="volume"
+    min="0"
+    max="100"
+    value="50"
+    aria-labelledby="volume-label volume-description"
+  >
+
+  <p id="volume-description">
+    Adjust the volume level of the audio.
+  </p>
+</body>
+</html>
